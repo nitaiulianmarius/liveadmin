@@ -1,0 +1,12 @@
+.vs/
+build/
+dist/
+.vscode/
+**/bin/
+**/obj/
+*.user
+*.suo
+*.pdb
+*.cache
+Thumbs.db
+Desktop.ini
